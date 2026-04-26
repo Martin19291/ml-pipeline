@@ -25,6 +25,12 @@ def handle_missing_values(df):
         if col in df.columns:
             df[col] = df[col].fillna(0)
 
+    # LotFrontage - fill with median by Neighborhood
+    if 'LotFrontage' in df.columns and df['LotFrontage'].isnull().sum() > 0:
+        df['LotFrontage'] = df.groupby('Neighborhood')['LotFrontage'].transform(
+            lambda x: x.fillna(x.median())
+        )
+
     # fill remaining numerical with median
     num_cols = df.select_dtypes(include=[np.number]).columns
     for col in num_cols:
