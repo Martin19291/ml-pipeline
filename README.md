@@ -53,14 +53,14 @@ python main.py
 2. **EDA** — Jupyter notebook with distributions, scatter plots, missing value analysis
 3. **Preprocessing** — handles missing values, removes outliers
 4. **Feature Engineering** — creates new features (TotalSF, HouseAge, etc.), one-hot encoding
-5. **Model Training** — Linear Regression and Random Forest
+5. **Model Training** — Ridge Regression and Random Forest
 6. **Evaluation** — RMSE, MAE, R2 metrics with visualizations
 
 ## Models
 
 | Model             | RMSE     | R2    |
 |-------------------|----------|-------|
-| Linear Regression | ~$30,000 | ~0.87 |
+| Ridge Regression | ~$30,000 | ~0.87 |
 | Random Forest     | ~$25,000 | ~0.90 |
 
 *Exact values may vary slightly between runs.*
