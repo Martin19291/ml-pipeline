@@ -24,7 +24,7 @@ def plot_predictions(y_test, y_pred, model_name, filename=None):
     plt.tight_layout()
     if filename:
         plt.savefig(os.path.join(OUTPUT_DIR, filename), dpi=100, bbox_inches='tight')
-    plt.show()
+    plt.close()
 
 
 def plot_residuals(y_test, y_pred, model_name, filename=None):
@@ -47,7 +47,7 @@ def plot_residuals(y_test, y_pred, model_name, filename=None):
     plt.tight_layout()
     if filename:
         plt.savefig(os.path.join(OUTPUT_DIR, filename), dpi=100, bbox_inches='tight')
-    plt.show()
+    plt.close()
 
 
 def plot_feature_importance(features, filename=None):
@@ -66,7 +66,7 @@ def plot_feature_importance(features, filename=None):
     plt.tight_layout()
     if filename:
         plt.savefig(os.path.join(OUTPUT_DIR, filename), dpi=100, bbox_inches='tight')
-    plt.show()
+    plt.close()
 
 
 def plot_model_comparison(results, filename=None):
@@ -89,4 +89,4 @@ def plot_model_comparison(results, filename=None):
     plt.tight_layout()
     if filename:
         plt.savefig(os.path.join(OUTPUT_DIR, filename), dpi=100, bbox_inches='tight')
-    plt.show()
+    plt.close()
