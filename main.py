@@ -58,9 +58,9 @@ def main():
     X_train, X_test, y_train, y_test = split_data(df)
     X_train_scaled, X_test_scaled, scaler = scale_features(X_train, X_test)
 
-    # Linear Regression
+    # Ridge Regression
     lr_model = train_linear_regression(X_train_scaled, y_train)
-    lr_results = evaluate_model(lr_model, X_test_scaled, y_test, "Linear Regression")
+    lr_results = evaluate_model(lr_model, X_test_scaled, y_test, "Ridge Regression")
 
     # Random Forest (doesn't need scaling)
     rf_model = train_random_forest(X_train, y_train)

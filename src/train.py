@@ -1,6 +1,6 @@
 import numpy as np
 from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
+from sklearn.linear_model import Ridge
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.preprocessing import StandardScaler
 
@@ -29,10 +29,10 @@ def scale_features(X_train, X_test):
 
 
 def train_linear_regression(X_train, y_train):
-    """Train a Linear Regression model."""
-    model = LinearRegression()
+    """Train a Ridge Regression model."""
+    model = Ridge(alpha=1.0)
     model.fit(X_train, y_train)
-    print("Linear Regression trained")
+    print("Ridge Regression trained")
     return model
 
 
